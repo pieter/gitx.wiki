@@ -9,6 +9,7 @@ h3. Major features
 h3. Smaller features
 
 * Graph colours
+* Nicer label colours. These two should be easy and are a nice way to start contributing.
 * Nicer diff display
 * Cmd+f find-in-diff/raw-file [dbr]
 
