@@ -5,19 +5,13 @@ h3. Major features
 
 h3. Smaller features
 
-* Search by SHA1 hash 
 * Display SHA1 hashes as a column in the commit log list
 * Link commits in messages
-* Index of changed files above diff viewer.
 * Cmd+f find-in-diff/raw-file [dbr]
 * Search for strings added/removed like gitk. [adamfranco]
-* change the font in the diff view, or make it antialiased. [elan]
-* Use rename detection when showing diffs [heipei]
 * Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
 * Produce graphs similar to those on github (language pie, impact, punch card)
 * Multiple selection in commit window (i.e. shift-click a range of files to stage)
-* Disable integration to other services (for now Gist and Gravatar) [dlundqvist (based on cj/preferences branch)]
-* Respond to drag action (open) on application icon
 
 h3. Smallest / Bug features
 
