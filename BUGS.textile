@@ -1,4 +1,5 @@
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
+* After completing a commit and switching back to the graph, the graph isn't updated with the new commit information.
 
 h2. Triaged
 
