@@ -80,6 +80,3 @@ h3. Open Ideas
 * Store the last 5-10 commit messages so they can easily be reused. - Ben Carpenter (ben @ bencarpenter.org)
 ** The question remains whether 5-10 should be stored in general or for each repo (harder) - [heipei]
 *** I'm fine with 'in general.'  I think that is beneficial enough. -- Ben Carpenter (ben @ bencarpenter.org) [bcarpenter]
-
-* Font / Font-size preference - "Matt Darby":http://github.com/mdarby
-
