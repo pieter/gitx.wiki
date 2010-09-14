@@ -5,6 +5,7 @@ h3. Major features
 
 h3. Smaller features
 
+* Link commits in messages
 * Nicer diff display
 * Index of changed files above diff viewer.
 * Cmd+f find-in-diff/raw-file [dbr]
@@ -15,4 +16,3 @@ h3. Smallest / Bug features
 
 * Use a ValueTransformer for date string display
 * Use a persistent cat-file pipe
-* -Remember window size.- Done
