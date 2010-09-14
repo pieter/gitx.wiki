@@ -35,3 +35,7 @@ You can help in a couple of ways:
 ** Create interface mockups if you have a better idea.
 ** Fix some of the graphing code
 * Use it and [[file bugs|BUGS]]. If I don't hear about it, I won't fix it :)
+
+h2. When changing the XIB's
+
+If you are going to change the interface, *PLEASE* use XCode 3.1. XCode 3.1 actually produces xibs that are mergeable, in contrast to previous XCode versions.
