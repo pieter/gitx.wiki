@@ -14,3 +14,7 @@ Put your ideas below:
 <br>
 
 * On the commit view, a simple push/pull feature would be awesome, even if it were only to the default remote (i.e. what git push without any arguments would do). GitX is really great for newbies, and I'm trying to get my whole team on git. Push/pull would make it that much better. -"Josh Davey":http://github.com/jgdavey
+
+<br>
+
+* On the commit view, the ability to show the entire file would be very handy. I tend to end up working on files that are code exported from a system that are very repetitive. So even with the context at the highest setting it's often hard to see where the changes are taking place. I suppose another "fix" would be just doubling or tripling the maximum value of the context.
