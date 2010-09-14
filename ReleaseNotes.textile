@@ -3,7 +3,7 @@ h3. Changes in v0.6
 This release has the following new features and enhancements:
 
 * The diff display now looks much nicer, using boxes to segment files
-* The toolbar can now me customized
+* The toolbar can now be customized
 * Images that have been changed or added in a commit can now be viewed inline in GitX
 * GitX has gained a preference pane which allows you to specify a git path and disable the Gist and Gravatar integration
 * The commit interface is now more intuitive. Particularly, you can now select multiple files and use drag and drop to stage / unstage files
