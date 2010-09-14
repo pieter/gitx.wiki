@@ -65,7 +65,5 @@ h3. Open Ideas
 
 * Cmd+f find-in-diff/raw-file [dbr]
 
-* Search for strings added/removed like gitk. [adamfranco]
-
 * Remember file selection for tree view, add back/forward-buttons above it and make it show not just the current file but a diff to the previous version as well. Basically a "git log -p" for any file/dir in the tree. - "Phil Huibonhoa":http://github.com/phuibonhoa and "tom hirashima":http://github.com/thirashima
 ** Yes, that is certainly something we do need and high on my wish-list as well - [heipei]
