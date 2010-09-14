@@ -20,7 +20,7 @@ h2. Features
 
 h2. Screenshots
 
-<img src="http://ss.frim.nl/==821" />
+<img src="http://ss.frim.nl/==828" />
 
 * <a href="http://frim.frim.nl/GitX6.mov">There is also a movie showing most features</a>
 
