@@ -18,6 +18,10 @@ launch path not accessible'
     2493487634
 )
 Trace/BPT trap
+$ which gitx
+/usr/bin/gitx
+$ ls -al /usr/bin/ | grep gitx
+lrwxr-xr-x    1 root   wheel           46 Sep 16 10:54 gitx -> /Applications/GitX.app/Contents/Resources/gitx
 </pre>
 
 h1. Finished
