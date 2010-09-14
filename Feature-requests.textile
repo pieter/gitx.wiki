@@ -89,5 +89,3 @@ h3. Open Ideas
 ** Select one or more commits on another branch and use a menu item/toolbar button to apply them to the current branch (or fail, if they don't apply cleanly :-). As is I have to copy/paste checksums, which gets pretty tedious.
 
 * Provide an AppleScript interface to expose the current Git repository, selected file, and commit message. This would make it easier for users to do external scripting of commands not directly supported by GitX, e.g. for calling "stg refresh" with the current file when working with StGit. [mbhutton]
-
-* Provide commands for working with Stacked Git (StGit). An AppleScript interface would mitigate the need for this. [mbhutton]
