@@ -11,4 +11,4 @@ h2. Screenshots
 <img src="http://ss.frim.nl/==784" />
 
 * <a href="http://frim.frim.nl/GitX1.mov">Movie 1 showing search</a>
-* <a href="http://frim.frim.nl/GitX1.mov">Movie 2 showing speed, parent walking</a>
+* <a href="http://frim.frim.nl/GitX2.mov">Movie 2 showing speed, parent walking</a>
