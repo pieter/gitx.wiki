@@ -1,34 +1,12 @@
-GitX is a Git history viewer (like gitk) for OS X.
+GitX is a git GUI specifically for Mac OS X. It currently features a history viewer much like gitk and a commit GUI like git gui. But then in silky smooth OS X style!
 
 h2. Download
 
-The newest version of GitX is 0.4.1. This version can be downloaded from <a href="http://frim.frim.nl/GitXStable.app.zip">here</a>. To see what has changed, read the [[ReleaseNotes]]. Note that GitX only runs on Leopard and higher.
+The newest version of GitX is 0.4.1. This version can be downloaded from <a href="http://frim.frim.nl/GitXStable.app.zip">here</a>. 
 
-After you have started it once, you can install the command-line tool through the menu (GitX->Enable Terminal Usage…). This will install a "gitx" binary in /usr/bin.  <b>Note that you have to reinstall the command-line tool after upgrading to 0.3!</b>.
+h2. Screenshots, movies, etc
 
-h2. Documentation
-
-GitX's documentation can be found at <a href="http://gitx.frim.nl/UserManual.html">http://gitx.frim.nl/UserManual.html</a>
-h2. Features
-
-* Show pretty information for any revision
-* Fast
-* Nice Aqua interface
-* Quickly search for any commit subject / author
-* Explore tree of any revision
-* QuickLook any file in any revision!
-* Double click any file or directory in a tree to open that version
-* Auto-updates
-
-h2. Screenshots
-
-History View:
-<img src="http://ss.frim.nl/==891" />
-
-Commit View:
-<img src="http://ss.frim.nl/==892" />
-
-* <a href="http://gitx.frim.nl/Movies/GitX6.mov">There is also an old screencast showing some features</a>
+These, and more, can be found on the <a href="http://gitx.frim.nl">GitX Homepage</a>.
 
 h2. Helping out
 
