@@ -76,7 +76,3 @@ h3. Open Ideas
 
 * Remember file selection for tree view, add back/forward-buttons above it and make it show not just the current file but a diff to the previous version as well. Basically a "git log -p" for any file/dir in the tree. - "Phil Huibonhoa":http://github.com/phuibonhoa and "tom hirashima":http://github.com/thirashima
 ** Yes, that is certainly something we do need and high on my wish-list as well - [heipei]
-
-* Store the last 5-10 commit messages so they can easily be reused. - Ben Carpenter (ben @ bencarpenter.org)
-** The question remains whether 5-10 should be stored in general or for each repo (harder) - [heipei]
-*** I'm fine with 'in general.'  I think that is beneficial enough. -- Ben Carpenter (ben @ bencarpenter.org) [bcarpenter]
