@@ -10,6 +10,8 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* QuickView on files in commit log view -- this would be very helpful for binary file viewing
+
 * Add proper stash listing and diffing, as well as save/pop/apply/drop. I'm fine with only supporting conflict-free stash operations. Ideally should be able to --patch with `git stash save` - "ljharb":http://github.com/ljharb
 
 * Just like "Refresh" in the menu, add "Fetch" to the menu for `git fetch`. - "ljharb":http://github.com/ljharb
