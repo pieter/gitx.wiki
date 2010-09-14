@@ -24,6 +24,8 @@ $ ls -al /usr/bin/ | grep gitx
 lrwxr-xr-x    1 root   wheel           46 Sep 16 10:54 gitx -> /Applications/GitX.app/Contents/Resources/gitx
 </pre>
 
+bq. I can't really debug this without more information. Can you look in your Console log for more debug information? Does git work if you start it from the Finder? How about using 'gitx' while it's already running? Do you have any other (older?) copies of GitX somewhere?
+
 h1. Finished
 
 * Graphs sometimes draw lines incorrectly
