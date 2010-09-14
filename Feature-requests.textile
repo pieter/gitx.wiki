@@ -10,6 +10,8 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* When viewing the history of a single file, allow diffing of non-consecutive commits by selecting two commits in the History View. - [jzinn]
+
 * Track changes to the folders/files in the repository (using fsevents or kqueue) and do a "refresh" in response to them. - [uliwitness]
 
 * honour the "commit.template" config variable
