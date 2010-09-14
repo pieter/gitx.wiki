@@ -3,6 +3,8 @@ h3. Major features
 * Git-GUI like behaviour
 * Repository list
 * Diff between any two commits / files
+* Show Tags and current branch locations (like gitk or qgit)
+* Show remote branches
 
 h3. Smaller features
 
