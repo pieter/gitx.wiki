@@ -1,3 +1,10 @@
+h3. Changes in v0.4.1:
+
+* The diff display is now much faster
+* More locations are now searched for a default git
+* Code pasted online is now private
+
+
 h3. Changes in v0.4:
 
 * A new commitview, allowing you to selectively add changes and commit them.
