@@ -10,6 +10,8 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* An option to automatically refresh the view instead of hitting Cmd-R [dlwh]: It does not work (v0.7.1) [toy]
+
 * If the Application is installed in the Homefolder and there is a $HOME/bin folder, install the 'gitx' command line support there, not at /usr/local/bin -- [zeisss]
 
 * Make GitX keyboard navigatable. - "niko":http://github.com/niko/
