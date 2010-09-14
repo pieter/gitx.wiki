@@ -1,4 +1,3 @@
-* After reordering a commit list, it's impossible to get the graph back
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
 
 h2. Triaged
@@ -8,6 +7,7 @@ h2. Triaged
 
 h2. Finished
 
+* After reordering a commit list, it's impossible to get the graph back
 * Graphs sometimes draw lines incorrectly
 * Refreshing doesn't refresh the position of the labels
 * Graphs are still drawn when having a search
