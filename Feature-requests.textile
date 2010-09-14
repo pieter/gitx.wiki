@@ -12,6 +12,8 @@ h3. Open Ideas
 
 * Track changes to the folders/files in the repository (using fsevents or kqueue) and do a "refresh" in response to them. - [uliwitness]
 
+* honour the "commit.template" config variable
+
 * Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox) - [rwest]
 
 * Ignore the files listed in .gitignore in the listing of changed files. - [jammon]
