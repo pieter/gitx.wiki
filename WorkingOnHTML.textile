@@ -1,4 +1,3 @@
-
 h3. Getting started
 
 It's probably easiest to download the 'unstable' release from the [[Frontpage|Home]] (or directly at [http://frim.frim.nl/GitX.app.zip] ).
@@ -8,3 +7,11 @@ To get the raw source of the current HTML view, you can press the 'c' key to cop
 h3. Changing the source
 
 After you know what you want to change, the best way to proceed is to change the js / html code and see what GitX makes of it. You can either directly edit the files in the package or, clone the GitX code and use XCode. After you saved, your changes you can restart GitX and your changes should be immediately visible. Prototype is included with GitX. It's API reference is here: http://www.prototypejs.org/api. If you want to include other libraries, such as scriptaculous for animations or so, that is no problem. Furthermore, the HTML view uses WebKit for its rendering, so a lot of methods and css selectors are also available. For example, I use the css -webkit-rounded-corners attribute to create rounded corners in diffs.
+
+h3. Debugging
+
+To enable the Web Inspector in the GitX HTML views, run the following command in a terminal window. You can now right click in the web views and select 'Inspect Element' to open the Web Inspector. Web Inspector allows you to browse the DOM, inspect CSS, and evaluate JavaScript expressions.
+
+<code>
+defaults write nl.frim.GitX  WebKitDeveloperExtras -bool true
+</code>
