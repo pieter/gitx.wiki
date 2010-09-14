@@ -10,6 +10,8 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* Ignore certain branches on request. best configured via a per repository config file (idea: i keep issues of my project in the same repo but do not want to have them always intertwined with my line of development in gitx).
+
 * Run git hooks, especially creating commit message [toy]
 
 * An option to automatically refresh the view instead of hitting Cmd-R [dlwh]: It does not work (v0.7.1) [toy]
