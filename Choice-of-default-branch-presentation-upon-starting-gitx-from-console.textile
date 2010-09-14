@@ -1,1 +1,1 @@
-This page needs to be deleted.
+This page needs to be deleted; all feature and bug requests have moved to "Lighthouse":http://gitx.lighthouseapp.com/projects/17830-gitx.
