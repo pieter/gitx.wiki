@@ -2,4 +2,4 @@ The following image describes the UI for a sidebar that would allow simpler navi
 
 I've left out any icons that would go next to the list items, but the final application would probably do well to include icons next to list items since this is the common form for sidebar items.
 
-! http://farm4.static.flickr.com/3050/2917636101_15090bcf56_o.png !:http://www.flickr.com/photos/dgrijalva/2917636101/
+!http://farm4.static.flickr.com/3050/2917636101_15090bcf56_o.png!:http://www.flickr.com/photos/dgrijalva/2917636101/
