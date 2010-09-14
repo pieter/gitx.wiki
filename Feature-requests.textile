@@ -91,5 +91,3 @@ h3. Open Ideas
 * Provide an AppleScript interface to expose the current Git repository, selected file, and commit message. This would make it easier for users to do external scripting of commands not directly supported by GitX, e.g. for calling "stg refresh" with the current file when working with StGit. [mbhutton]
 
 * Provide commands for working with Stacked Git (StGit). An AppleScript interface would mitigate the need for this. [mbhutton]
-
-* In Commit View, discarding unversioned files should delete them, instead of just doing nothing.
