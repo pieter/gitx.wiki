@@ -5,15 +5,16 @@ If you add a feature here, please add your name or github username, as the wiki 
 h3. Open Ideas
 
 * Inserting the first N digits of a SHA-1 should get me the matching commit(s) - "asymmetric":http://github.com/asymmetric
-<br />
+** It already does? Try inserting a SHA into the search-box switched to "SHA" - heipei<br />
 
 * Choice of default branch presentation upon starting gitx from console.
 I would like the default view upon starting gitx to be a view of ALL branches so I can quickly see the current state of synchronization between the different branches. At the moment upon starting gitx, I have to select “All branches” from the pull down. This itself is not a problem but you do it many times a day it becomes repetitive. If there were an option in the preferences to choose a default view then I could specify that I wish to view all branches as my default view. - "Kevin McDonagh":http://www.github.com/kevinmcdonagh
-
+** The idea is certainly understandable. In the meantime, if you start from Terminal, use "gitx --all" - heipei
 
 <br>
 
 * I would like to see translations, and i would also help on the german translation as well, though i haven't done any translation on mac os x apps, so i would've to read some stuff before helping out --[Kellertuer]
+** While localization is usually a low-hanging fruit and a good way to get started in a project, I'm opposed to localizing any component of git. - heipei
 
 <br>
 * Possibility to collapse commits in history view that are neither merge nor branch points so I have a better overview over merge status. "Uwe Mesecke":http://www.github.com/umesecke
