@@ -14,6 +14,7 @@ h3. Smaller features
 * Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
 * Produce graphs similar to those on github (language pie, impact, punch card)
 * Multiple selection in commit window (i.e. shift-click a range of files to stage)
+* Disable integration to other services (for now Gist and Gravatar) [dlundqvist (based on cj/preferences branch)]
 
 h3. Smallest / Bug features
 
