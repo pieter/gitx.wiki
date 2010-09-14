@@ -1,13 +1,12 @@
 h3. Major features
 
-* Gitk-like graph
 * Git-GUI like behaviour
 * Repository list
 * Diff between any two commits / files
 
 h3. Smaller features
 
-* Branch switching
+* Graph colours
 * Nicer diff display
 * Shortcut to jump to search field (Cmd+alt+F would be best, as it's what Safari uses) [dbr]
 * Cmd+f find-in-diff/raw-file [dbr]
