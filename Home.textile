@@ -1,7 +1,14 @@
 GitX is a more native clone of Gitk for OS X.
 
-Screenshot:
+h2. Downloads
+
+A recent version can be downloaded from <a href="http://frim.frim.nl/GitTest.app.zip">here</a>. After you have started it once, you probably want to make a bash alias / shell script:
+
+    open -b nl.frim.GitTestAppVienna:GitTest
+
+h2. Screenshots
 
 <img src="http://ss.frim.nl/==781" />
 
-There is also a movie <a href="http://frim.frim.nl/GitX1.mov">here</a>
+* <a href="http://frim.frim.nl/GitX1.mov">Movie 1 showing search</a>
+* <a href="http://frim.frim.nl/GitX1.mov">Movie 2 showing speed, parent walking</a>
