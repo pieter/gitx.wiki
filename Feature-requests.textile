@@ -5,6 +5,7 @@ If you add a feature here, please add your name or github username, as the wiki 
 h3. Open Ideas
 
 <br>
+* Possibility to collapse commits in history view that are neither merge nor branch points so I have a better overview over merge status. "Uwe Mesecke":http://www.github.com/umesecke
 * I'd like to see both the selected branch _and_ the branch it is tracking in the history view.
 
 * Edit any commit from the history view; would rewind to the selected commit and allow you to amend it in the commit view. - "Joe":http://www.github.com/faithfulgeek
