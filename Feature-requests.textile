@@ -17,4 +17,4 @@ Put your ideas below:
 
 <br>
 
-* On the commit view, the ability to show the entire file would be very handy. I tend to end up working on files that are code exported from a system that are very repetitive. So even with the context at the highest setting it's often hard to see where the changes are taking place. I suppose another "fix" would be just doubling or tripling the maximum value of the context.
+* On the commit view, the ability to show the entire file would be very handy. I tend to end up working on files that are code exported from a system that are very repetitive. So even with the context at the highest setting it's often hard to see where the changes are taking place. I suppose another "fix" would be just doubling or tripling the maximum value of the context. -- "drewish":http://github.com/drewish
