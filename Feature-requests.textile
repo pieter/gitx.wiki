@@ -2,8 +2,6 @@ Feature requests, like bugs, belong at "Lighthouse":http://gitx.lighthouseapp.co
 
 h3. Open Ideas
 
-* Optional list of consistently-left-justified branches. My dev team has the shared branches "live", "master" and "dev" and I'd like a preference that allows me to specify that their branch lines always be the leftmost 3 in that order. I.e., if `git branch --contains 123` emits "live", that commit's circle should be to the left of all other branch lines; otherwise, if it emits "master", to the left of all other branches except live, etc. (If, say, master forks and then remerges with itself, those lines should share a color and stay between live's and dev's.) This would make it much easier to track shared vs. personal branches long-term, without having to follow lines with my finger.
-
 * Also, show me a list of `git branch --contains 123` output while I'm viewing commit 123, right under the list of Parent commits.
 
 * External diff shortcut (either keyboard, menu or both) which opens an external diff tool (probably opendiff / FileMerge by default). [pschella]
@@ -15,8 +13,6 @@ h3. Open Ideas
 * honor the "commit.template" config variable
 
 * Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox).  Make sure it works for 3-fingered swipes on a MacBook, too. - [rwest]
-
-* Ignore certain branches on request. best configured via a per repository config file (idea: i keep issues of my project in the same repo but do not want to have them always intertwined with my line of development in gitx).
 
 * If the Application is installed in the Homefolder and there is a $HOME/bin folder, install the 'gitx' command line support there, not at /usr/local/bin -- [zeisss]
 
