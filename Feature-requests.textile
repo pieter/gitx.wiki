@@ -15,6 +15,7 @@ h3. Open Ideas
 * Also, show me a list of `git branch --contains 123` output while I'm viewing commit 123, right under the list of Parent commits.
 
 * Toolbar button (+keyboard shortcut) to show/hide history view (e.g. the top panel) to have more screen space when reading the diff. [pschella]
+** Idea for keyboard shortcut: cmd-shift-E (to match the similar command in Xcode) - [kelan]
 
 * External diff shortcut (either keyboard, menu or both) which opens an external diff tool (probably opendiff / FileMerge by default). [pschella]
 
