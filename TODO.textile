@@ -1,6 +1,6 @@
 h2. Use of this wiki page.
 
-There's some misunderstanding between the use of this page and the [[Feature Requests]] page. I use this page as my own Todo list, with thinks that I (Pieter) might want to implement myself in the future (though anyone is welcome to pick one of these things and implement them). If you'd like to see new features, please add them to the [[Feature Requests]] page instead. Thanks.
+There's some misunderstanding between the use of this page and the [[Feature Requests]] page. I use this page as my own Todo list, with things that I (Pieter) might want to implement myself in the future (though anyone is welcome to pick one of these things and implement them). If you'd like to see new features, please add them to the [[Feature Requests]] page instead. Thanks.
 
 h3. Major features
 
