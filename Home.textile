@@ -8,6 +8,9 @@ After you have started it once, you can install the command-line tool through th
 
 The 0.4 preview with a commit view can be found <a href="http://frim.frim.nl/GitX.app.zip">here</a>.
 
+h2. Documentation
+
+GitX's documentation can be found at <a href="http://frim.frim.nl/gitx/UserManual.html">http://frim.frim.nl/gitx/UserManual.html</a>
 h2. Features
 
 * Show pretty information for any revision
