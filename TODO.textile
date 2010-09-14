@@ -11,7 +11,6 @@ h3. Smaller features
 * Search for strings added/removed like gitk. [adamfranco]
 * Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
 * Produce graphs similar to those on github (language pie, impact, punch card)
-* Multiple selection in commit window (i.e. shift-click a range of files to stage)
 
 h3. Smallest / Bug features
 
