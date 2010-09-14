@@ -8,7 +8,6 @@ A recent version can be downloaded from <a href="http://frim.frim.nl/GitTest.app
 
 h2. Screenshots
 
-<img src="http://ss.frim.nl/==784" />
+<img src="http://ss.frim.nl/==791" />
 
-* <a href="http://frim.frim.nl/GitX1.mov">Movie 1 showing search</a>
-* <a href="http://frim.frim.nl/GitX2.mov">Movie 2 showing speed, parent walking</a>
+* <a href="http://frim.frim.nl/GitX4.mov">There is also a movie showing most features</a>
