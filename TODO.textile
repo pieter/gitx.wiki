@@ -10,7 +10,7 @@ h3. Smaller features
 * Index of changed files above diff viewer.
 * Cmd+f find-in-diff/raw-file [dbr]
 * Show correct graphs with graph limiting
-** Currently, the graph is not displayed when loading commits with graph limiting, because gitx can't find the parents. Do what gitk does: For each parent that can't be found, exec a `git rev-list --first-parent --max-count=1 PARENT_HASH -- LIMITING` and rewrite the parent to use that response
+** Currently, the graph is not displayed when loading commits with graph limiting, because gitx can't find the parents. Do what gitk does: For each parent that can't be found, exec a <pre>git rev-list --first-parent --max-count=1 PARENT_HASH -- LIMITING</pre> and rewrite the parent to use that response
 * Search for strings added/removed like gitk. [adamfranco]
 * change the font in the diff view, or make it antialiased. [elan]
 
