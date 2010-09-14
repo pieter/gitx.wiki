@@ -4,7 +4,7 @@ h2. Downloads
 
 A recent version can be downloaded from <a href="http://frim.frim.nl/GitTest.app.zip">here</a>. After you have started it once, you probably want to make a bash alias / shell script:
 
-    open -b nl.frim.GitTestAppVienna:GitTest
+    open -b nl.frim.GitX
 
 h2. Screenshots
 
