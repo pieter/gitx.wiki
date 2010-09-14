@@ -6,7 +6,7 @@ The newest version of GitX is 0.3.1. This version can be downloaded from <a href
 
 After you have started it once, you can install the command-line tool through the menu (GitX->Enable Terminal Usage…). This will install a "gitx" binary in /usr/bin.  <b>Note that you have to reinstall the command-line tool after upgrading to 0.3!</b>.
 
-An unstable version can sometimes be downloaded from <a href="http://frim.frim.nl/GitX.app.zip">here</a>.
+The 0.4 preview with a commit view can be found <a href="http://frim.frim.nl/GitX.app.zip">here</a>.
 
 h2. Features
 
