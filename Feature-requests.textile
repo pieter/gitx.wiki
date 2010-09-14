@@ -1,90 +1,61 @@
 Put your ideas below (new ones at the top). Please have a look at the "GitXLighthouse-Tracker":http://gitx.lighthouseapp.com/projects/17830-gitx first to see if your feature hasn't been requested already.
 
-If you add a feature here, please add your name or github username, as the wiki currently lacks any decent history information.
+If you add a feature here under "Open ideas", please add your name or github username, as the wiki currently lacks any decent history information.
+
+h3. Commonly requested features
+* Push/pull/merge - This is not your simple feature-request but rather a fundamental change to GitX, UI-wise as well as design-wise. Rest assured it is on the TODO-list for the future. - [heipei]
+
+* Recently-used-repositories view/start-screen - This is in the TODO as well - [heipei]
 
 h3. Open Ideas
 
-* Inserting the first N digits of a SHA-1 should get me the matching commit(s) - "asymmetric":http://github.com/asymmetric
-** It already does? Try inserting a SHA into the search-box switched to "SHA" - heipei<br />
+* Add a preference so that GitX shows "All (local) branches" on startup. - "Kevin McDonagh":http://www.github.com/kevinmcdonagh
+** Good idea. In the meantime, if you start from Terminal, use "gitx --all" - [heipei]
 
-* Choice of default branch presentation upon starting gitx from console.
-I would like the default view upon starting gitx to be a view of ALL branches so I can quickly see the current state of synchronization between the different branches. At the moment upon starting gitx, I have to select “All branches” from the pull down. This itself is not a problem but you do it many times a day it becomes repetitive. If there were an option in the preferences to choose a default view then I could specify that I wish to view all branches as my default view. - "Kevin McDonagh":http://www.github.com/kevinmcdonagh
-** The idea is certainly understandable. In the meantime, if you start from Terminal, use "gitx --all" - heipei
+* Localization (german for example) [Kellertuer]
+** While localization is usually a low-hanging fruit and a good way to get started in a project, I'm opposed to localizing any component of git/GitX. - [heipei]
 
-<br>
-
-* I would like to see translations, and i would also help on the german translation as well, though i haven't done any translation on mac os x apps, so i would've to read some stuff before helping out --[Kellertuer]
-** While localization is usually a low-hanging fruit and a good way to get started in a project, I'm opposed to localizing any component of git. - heipei
-
-<br>
 * Possibility to collapse commits in history view that are neither merge nor branch points so I have a better overview over merge status. "Uwe Mesecke":http://www.github.com/umesecke
-* I'd like to see both the selected branch _and_ the branch it is tracking in the history view.
 
-* Edit any commit from the history view; would rewind to the selected commit and allow you to amend it in the commit view. - "Joe":http://www.github.com/faithfulgeek
-** I think this would a) be the wrong way to learn about git history b) result in a shitload of related problems. - "heipei":http://github.com/heipei/gitx/commits/bugfixes
-
-<br>
+* Show branch _and_ the branch it is tracking.
+** This is a tricky one, since the branch being tracked depends on the remote being pulled from. So you might have a lot of branches being tracked.
 
 * Cmd+f find-in-diff/raw-file [dbr]
 
-<br>
-
 * Search for strings added/removed like gitk. [adamfranco]
 
-<br>
+* Remember file selection for tree view, add back/forward-buttons above it and make it show not just the current file but a diff to the previous version as well. Basically a "git log -p" for any file/dir in the tree. - "Phil Huibonhoa":http://github.com/phuibonhoa and "tom hirashima":http://github.com/thirashima
+** Yes, that is certainly something we do need and high on my wish-list as well - [heipei]
 
-* A simple repo manager would also be nice. Just a seperate window you could open to quickly access all your common repos. Something like Twitterrific would be more awesome of course ;) On the same note perhaps some kind of Quicksilver integration.
+* Store the last 5-10 commit messages so they can easily be reused. - Ben Carpenter (ben @ bencarpenter.org)
+** The question remains whether 5-10 should be stored in general or for each repo (harder) - [heipei]
 
-<br>
+* Font / Font-size preference - "Matt Darby":http://github.com/mdarby
 
-* In the History > Tree view, I would love a way to trace a file’s history for the current branch. So when you select a file it would show the file in its current state (like it does now). Then there would be a button to see a diff of the last commit (ie current state vs state before last commit was applied). Then from there you could hit the button again to see a diff of the commit before that and so on. -"Phil Huibonhoa":http://github.com/phuibonhoa
-** seconded. basically, a way to show a "git log -p" for any file in the tree view would be very handy. - "tom hirashima":http://github.com/thirashima
-
-<br>
-
-* It would be nice to store the last 5-10 commit messages in a dropdown box so that we don't have to type them in from scratch when we want to re-use a previous commit message (TextMate does this w/SVN).  It is nice because I find that I reuse very similar looking commit messages. -- Ben Carpenter (ben @ bencarpenter.org)
-
-<br>
-
-* A font / font size preference would be nice! Thanks! "Matt Darby":http://github.com/mdarby
-
-<br>
-
-* On the commit view, a simple push/pull feature would be awesome, even if it were only to the default remote (i.e. what git push without any arguments would do). GitX is really great for newbies, and I'm trying to get my whole team on git. Push/pull would make it that much better. -"Josh Davey":http://github.com/jgdavey
-
-<br>
-
-* On the commit view, the ability to show the entire file would be very handy. I tend to end up working on files that are code exported from a system that are very repetitive. So even with the context at the highest setting it's often hard to see where the changes are taking place. I suppose another "fix" would be just doubling or tripling the maximum value of the context. -- "drewish":http://github.com/drewish
-
-<br>
-
-* In diff view, show trailing spaces as different colour to background. Otherwise if you remove trailing-whitespace, the diff "looks like nothing changed":http://img205.imageshack.us/img205/2530/changedspaces.png. An option to "show invisible characters" might work too. [dbr]
-
-<br>
-
-* In Commit View, the option to stage a single line (from the contextual menu), and/or (even better) an equivalent to the git add --interactive option of "s - split the current hunk into smaller hunks" [dbr]
-
-<br>
-
-* An option to automatically refresh the view instead of hitting Cmd-R [dlwh]
-
-h3. Unlikely
-
-* Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
-** I don't really like this. If you want to change the commit, just amend it and remove the accidentally commited files. ~Pieter
-
-<br>
-
-* Produce graphs similar to those on github (language pie, impact, punch card)
-** This is a funny gimmick, but is not as useful as all of the other features, which is why I'm hestitant to add it. ~Pieter
+* Show diffs in commit-view with the whole file as context (like calling diff with -U999999...) - "drewish":http://github.com/drewish
 
 h3. Obsolete
+* In Commit View, the option to stage a single line (from the contextual menu), and/or (even better) an equivalent to the git add --interactive option of "s - split the current hunk into smaller hunks" [dbr]
+** Will be in 0.7 - [heipei]
+
+* An option to automatically refresh the view instead of hitting Cmd-R [dlwh]
+** This is being done and should appear in 0.7
+
+* In diff view, show trailing spaces as different colour to background. Otherwise if you remove trailing-whitespace, the diff "looks like nothing changed":http://img205.imageshack.us/img205/2530/changedspaces.png. An option to "show invisible characters" might work too. [dbr]
+** Will be in 0.7 - [heipei]
+
+* Inserting the first N digits of a SHA-1 should get me the matching commit(s) - "asymmetric":http://github.com/asymmetric
+** It already does? Try inserting a SHA into the search-box switched to "SHA" - heipei
 
 * A place to easy set the author informations, name and email.
 ** This can be done in ~/.gitconfig.
 
-<br>
-
+h3. Unrealistic / Not wanted
 * In "Sequel Pro":http://www.sequelpro.com/ (formerly Cocoa MySQL) there is a Show/Hide console button  (use customize toolbar) in the tool bar in order to see the SQL being generated by the application. This same idea would make a great addition to GitX and would help people like me learn git commands faster. Thanks, Gustavo Delfino.
 ** I'm afraid this won't work with GitX/git. First of all because GitX calls all the plumbing-commands, so not the one's you would use directly. The second reason is that a few of the things are not simple "commands" in git but rather a series of commands mixed with interactive input by the user.
-
+* Edit any commit from the history view; would rewind to the selected commit and allow you to amend it in the commit view. - "Joe":http://www.github.com/faithfulgeek
+** I think this would a) be the wrong way to learn about git history b) result in a shitload of related problems. - [heipei]
+* Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
+** I don't really like this. If you want to change the commit, just amend it and remove the accidentally commited files.  - [Pieter]
+* Produce graphs similar to those on github (language pie, impact, punch card)
+** This is a funny gimmick, but is not as useful as all of the other features, which is why I'm hestitant to add it.  - [Pieter]
