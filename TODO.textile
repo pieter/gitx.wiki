@@ -3,8 +3,9 @@ h3. Major features
 * Git-GUI like behaviour
 * Repository list
 * Diff between any two commits / files
-* Show Tags and current branch locations (like gitk or qgit)
-* Show remote branches
+* -Show Tags and current branch locations (like gitk or qgit)-
+* -Show remote branches-
+* Ability to look past where master points (i.e. if you do a remote update)
 
 h3. Smaller features
 
