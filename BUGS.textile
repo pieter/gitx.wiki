@@ -1,10 +1,11 @@
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
-* (clj) There is a very very tiny white space between each segment of the lines on the tube-map its in the very center of each cell (where the circle would normally be drawn), and its not a white pixel, but a slightly lighter pixel than the rest. 
 
 h2. Triaged
 
 * Problems launching gitx from terminal: "launch path not accessible" or "Could not find a git binary! "
 ** This happens when the git binary can't be found. If it's not in your $PATH when starting gitx from the command-line, or when starting GitX by clicking on it, it's location is guessed from a few locations. This does not always work. In the future, it would be nice to have a clearer error message and to have a preference specifying the git location.
+* (clj) There is a very very tiny white space between each segment of the lines on the tube-map its in the very center of each cell (where the circle would normally be drawn), and its not a white pixel, but a slightly lighter pixel than the rest. 
+** This is because Cocoa draws a one-pixel border between the cells. I didn't manage to turn it off completely, so help is welcome :). It isn't completely white because of anti-aliasing.
 
 h2. Finished
 
