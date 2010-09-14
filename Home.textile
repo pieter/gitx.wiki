@@ -3,3 +3,5 @@ GitX is a more native clone of Gitk for OS X.
 Screenshot:
 
 <img src="http://ss.frim.nl/==780" />
+
+There is also a movie <a href="http://frim.frim.nl/GitX1.mov">here</a>
