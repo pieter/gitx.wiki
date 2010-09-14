@@ -34,7 +34,7 @@ h3. Open Ideas
 
 * On the commit view, the ability to show the entire file would be very handy. I tend to end up working on files that are code exported from a system that are very repetitive. So even with the context at the highest setting it's often hard to see where the changes are taking place. I suppose another "fix" would be just doubling or tripling the maximum value of the context. -- "drewish":http://github.com/drewish
 
-h3 Unlikely
+h3. Unlikely
 
 * Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
 ** I don't really like this. If you want to change the commit, just amend it and remove the accidentally commited files. ~Pieter
