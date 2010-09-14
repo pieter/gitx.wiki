@@ -16,7 +16,7 @@ h2. Features
 * Quickly search for any commit subject / author
 * Explore tree of any revision
 * QuickLook any file in any revision!
-* Double click file in tree to open that version
+* Double click any file or directory in a tree to open that version
 
 h2. Screenshots
 
