@@ -1,6 +1,5 @@
 * After reordering a commit list, it's impossible to get the graph back
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
-* Can't change the font in the diff view, or make it antialiased.
 
 h2. Triaged
 
