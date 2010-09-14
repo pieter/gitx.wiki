@@ -1,5 +1,9 @@
 Put your ideas below:
 
+* A place to easy set the author informations, name and email.
+
+<br>
+
 * It would be nice to store the last 5-10 commit messages in a dropdown box so that we don't have to type them in from scratch when we want to re-use a previous commit message (TextMate does this w/SVN).  It is nice because I find that I reuse very similar looking commit messages. -- Ben Carpenter (ben @ bencarpenter.org)
 
 <br>
