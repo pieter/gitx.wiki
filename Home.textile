@@ -2,7 +2,7 @@
 
 h2. Download
 
-* The *newest version* of GitX is 0.6.2. This version can be downloaded from <a href="http://gitx.frim.nl/Downloads/GitXStable.app.zip">here</a>. 
+* The *newest version* of GitX is 0.6.3. This version can be downloaded from <a href="http://gitx.frim.nl/Downloads/GitXStable.app.zip">here</a>. 
 * The *development head* can be found "here":http://github.com/pieter/gitx/tree/master. You'll need XCode to build GitX. If you're adventurous, you could try out other people's forks as well.
 
 h2. Helping Out
