@@ -17,6 +17,7 @@ h2. Features
 * Explore tree of any revision
 * QuickLook any file in any revision!
 * Double click any file or directory in a tree to open that version
+* Auto-updates
 
 h2. Screenshots
 
