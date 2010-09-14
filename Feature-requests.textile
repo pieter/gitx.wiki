@@ -85,8 +85,6 @@ h3. Open Ideas
 
 * Show diffs in commit-view with the whole file as context (like calling diff with -U999999...) - "drewish":http://github.com/drewish
 
-* GitX hangs on limited or disfunctional internet connection. I guess this is related to the gravatar support. It would if gravatar images where loaded aynchronously, such that these fails don't block GitX. [schmidt]
-
 * Interface to git cherry-pick. [nriley]
 ** Select one or more commits on another branch and use a menu item/toolbar button to apply them to the current branch (or fail, if they don't apply cleanly :-). As is I have to copy/paste checksums, which gets pretty tedious.
 
