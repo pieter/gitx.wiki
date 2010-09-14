@@ -7,6 +7,7 @@ h3. Open Ideas
 <br>
 
 * Edit any commit from the history view; would rewind to the selected commit and allow you to amend it in the commit view. - "Joe":http://www.github.com/faithfulgeek
+** I think this would a) be the wrong way to learn about git history b) result in a shitload of related problems. - "heipei":http://github.com/heipei/gitx/commits/bugfixes
 
 <br>
 
