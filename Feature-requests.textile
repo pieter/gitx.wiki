@@ -10,6 +10,8 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* Add proper stash listing and diffing, as well as save/pop/apply/drop. I'm fine with only supporting conflict-free stash operations. - "ljharb":http://github.com/ljharb
+
 * Just like "Refresh" in the menu, add "Fetch" to the menu for `git fetch`. - "ljharb":http://github.com/ljharb
 
 * Search currently offers by Subject, Author or SHA. I'd like to see by Commit body, similar to git log -S. - "jabley":http://github.com/jabley
@@ -18,13 +20,13 @@ h3. Open Ideas
 
 * Track changes to the folders/files in the repository (using fsevents or kqueue) and do a "refresh" in response to them. - [uliwitness]
 
-* honour the "commit.template" config variable
+* honor the "commit.template" config variable
 
 * Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox) - [rwest]
 
 * Ignore the files listed in .gitignore in the listing of changed files. - [jammon]
 
-* Preference to always show "All branches" when starting GitX - "rajiv":http://github.com/rajiv/
+* Preference to always show "All branches" when starting GitX - "rajiv":http://github.com/rajiv/ + "ljharb":http://github.com/ljharb
 
 * Ignore certain branches on request. best configured via a per repository config file (idea: i keep issues of my project in the same repo but do not want to have them always intertwined with my line of development in gitx).
 
@@ -49,7 +51,7 @@ h3. Open Ideas
 
 * Greater flexibility in diff format:  character by character diffs, ignore whitespace diffs and wrap long lines in particular.  This will make gitx much more useful for managing plain text (i.e. prose) repositories -   (note that http://gitx.lighthouseapp.com/projects/17830/tickets/161-feature-request-make-diff-output-switchable-to-color-words is a part duplicate of this request) [singingfish]
 
-* Add a preference so that GitX shows "All (local) branches" on startup. - "Kevin McDonagh":http://www.github.com/kevinmcdonagh
+* Add a preference so that GitX shows "All (local) branches" on startup. - "Kevin McDonagh":http://www.github.com/kevinmcdonagh + "ljharb":http://github.com/ljharb
 ** Good idea. In the meantime, if you start from Terminal, use "gitx --all" - [heipei]
 
 * Localization (german for example) [Kellertuer]
