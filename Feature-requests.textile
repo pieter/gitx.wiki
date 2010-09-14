@@ -46,8 +46,6 @@ h3. Open Ideas
 *** In the "Unstaged changes for #{file}" view: selecting hunks, staging hunks, unstaging hunks
 *** Cmd-Return or similar invokes the Commit action
 
-* Support for remotes (e.g. push, fast-forward-pull)
-
 * be able to view the history of a specific blob or tree - this is very useful when I am debugging a merge and need to see how something changed -- [danlucraft]
 
 * be able to do `gitx long/path/to/myapp` instead of `cd long/path/to/myapp; gitx`  This would make it more like other CLI editor launcher scripts.  -- [bcarpenter]
