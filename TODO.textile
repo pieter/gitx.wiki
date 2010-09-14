@@ -5,7 +5,6 @@ h3. Major features
 
 h3. Smaller features
 
-* Allow Gitx to open up in "Commit View" by default
 * Display SHA1 hashes as a column in the commit log list
 * Link commits in messages
 * Cmd+f find-in-diff/raw-file [dbr]
