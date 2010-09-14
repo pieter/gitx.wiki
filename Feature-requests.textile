@@ -31,6 +31,7 @@ h3. Open Ideas
 
 * Localization (german for example) [Kellertuer]
 ** While localization is usually a low-hanging fruit and a good way to get started in a project, I'm opposed to localizing any component of git/GitX. - [heipei]
+*** Why? [radex]
 
 * Possibility to collapse commits in history view that are neither merge nor branch points so I have a better overview over merge status. "Uwe Mesecke":http://www.github.com/umesecke
 
