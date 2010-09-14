@@ -1,1 +1,6 @@
-Bugs can be reported at <a href="http://gitx.lighthouseapp.com/projects/17830-gitx">Lighthouse</a>. I hope that works correctly. If you have trouble  in filing a bug there, you can put it on this page instead.
+Bugs can be reported at <a href="http://gitx.lighthouseapp.com/projects/17830-gitx">Lighthouse</a>. I hope that works correctly. If you have trouble  in filing a bug there, you can put it on this page instead. Please make sure that your bug hasn't already been reported (check "solved" bugs as well).
+
+h2. Common bugs / solutions
+
+* GitX displays commits weird/broken since upgrading to v0.6
+** Please try upgrading your git version to &ge; v1.5.6.
