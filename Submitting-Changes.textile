@@ -1,12 +1,10 @@
-(by pieter.  pulled from a thread in the bugbase)
+Emailing patches to the mailinglist (gitx@googlegroups.com) is the preferred way to contribute to the project. If you have a large amount of patches (say, > 10), then you can also send a mail to the list with a link to the changes. Use inline patches when possible so it's easier to comment on the patches. I'm a bit strict in accepting patches, so please don't be discouraged when I give comments on patches -- it's only to make them better. Giving feedback means I like the feature and would like to have it in GitX :).
 
-I don't really care how you submit your work. You can use github to push your commits and then send me a pull message. I'd prefer to have an email rather than a push message, so that I can reply to that immediately. I don't really like the github messaging part, because you can't use your mail client.
+Please don't use the github pull requests, as it's not possible to reply to those messages through a mail client, and they're private.
 
-You can also send me patches with your work (using, for example, git format-patch and git send-email). That way, I can reply to your commits in a mail message. This is useful if your patches need some modification.
+Clean up your patches before submitting them: Don't have parts of patches that add or remove irrelevant parts of code. Make sure the patches are in a logical order, and have a good explanatory commit message. This last parts includes commit subjects that fit on one line (less than 60 characters or so), and messages that are present tense rather than past tense (so "Add a one-line commit overview" instead of "Added a one-...".
 
-I do prefer patches/branches that are clean: They don't add or remove irrelevant parts of code, and the commits are logically ordered and have a clean commit message. This last parts includes commit subjects that fit on one line (less than 80 characters or so), and messages that are present tense rather than past tense (so "Add a one-line commit overview" instead of "Added a one-...".
-
-If you don't do that, I'll do it for you. Submitted patches will usually find their way in my own repository in the pu/initials/* branches, where I reformat them to my convention. If I react to your message with specific code improvements, it's often useful to check my repository to see if I did some of the changes already. You can then build on that, or send a message like "I'm ok with your changes"
+I might fix up the patches a bit before committing them. Submitted patches will usually find their way in my own repository in the pu/initials/* branches, where I reformat them to my convention. If I react to your message with specific code improvements, it's often useful to check my repository to see if I did some of the changes already. You can then build on that, or send a message like "I'm ok with your changes"
 
 h2. GitHub forks
 
