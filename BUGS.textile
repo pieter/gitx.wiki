@@ -1,5 +1,4 @@
 * After reordering a commit list, it's impossible to get the graph back
-* Refreshing doesn't refresh the position of the labels
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
 
 h2. Triaged
@@ -10,5 +9,6 @@ h2. Triaged
 h2. Finished
 
 * Graphs sometimes draw lines incorrectly
+* Refreshing doesn't refresh the position of the labels
 * Graphs are still drawn when having a search
 * Still issues with graphs. Try graphing git's git repository. There should only be one lane at the initial revision. (git://git.kernel.org/pub/scm/git/git.git) [Fixed in 0ab2d8476236542caeb35d54fcc42d12cee5143f|]
