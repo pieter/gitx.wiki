@@ -7,6 +7,7 @@ h3. Smaller features
 
 * Link commits in messages
 * Nicer diff display
+* Gravatar support for commiters in diff display
 * Index of changed files above diff viewer.
 * Cmd+f find-in-diff/raw-file [dbr]
 * Search for strings added/removed like gitk. [adamfranco]
