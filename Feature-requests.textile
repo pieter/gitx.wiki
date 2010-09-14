@@ -1,6 +1,4 @@
-Put your ideas below (new ones at the top). Please have a look at the "GitXLighthouse-Tracker":http://gitx.lighthouseapp.com/projects/17830-gitx first to see if your feature hasn't been requested already.
-
-If you add a feature here under "Open ideas", please add your name or github username, as the wiki currently lacks any decent history information.
+Feature requests, like bugs, belong at "Lighthouse":http://gitx.lighthouseapp.com/projects/17830-gitx. This page is here for purely historical reasons.
 
 h3. Open Ideas
 
