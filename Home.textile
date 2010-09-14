@@ -24,6 +24,14 @@ h2. Screenshots
 
 * <a href="http://frim.frim.nl/GitX5.mov">There is also a movie showing most features</a>
 
-h2. Contact
+h2. Helping out
 
-You can add feature requests and comments to this page.
+You can help in a couple of ways:
+
+* Start developing! Just clone the source and let me know what you made
+* Help out without developing. You don't need to know Objective-C to help. Here are a few things you can do:
+** Create a nice icons.
+** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do.
+** Create interface mockups if you have a better idea.
+** Give a nice algorithm that calculates how to draw the lines like Gitk
+* Use it and file bugs. If I don't hear about it, I won't fix it :)
