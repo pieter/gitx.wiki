@@ -6,7 +6,6 @@ h3. Major features
 
 h3. Smaller features
 
-* Option to show all branches at once (like @gitk --all@), useful for getting an overview of the branches. [adamj]
 * Nicer diff display
 * Index of changed files above diff viewer.
 * Cmd+f find-in-diff/raw-file [dbr]
