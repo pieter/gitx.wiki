@@ -5,6 +5,8 @@ h3. Major features
 
 h3. Smaller features
 
+* Search by SHA1 hash 
+* Display SHA1 hashes as a column in the commit log list
 * Link commits in messages
 * Index of changed files above diff viewer.
 * Cmd+f find-in-diff/raw-file [dbr]
