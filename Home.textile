@@ -1,8 +1,10 @@
 GitX is a more native clone of Gitk for OS X.
 
-h2. Downloads
+h2. Download
 
-A recent version can be downloaded from <a href="http://frim.frim.nl/GitX.app.zip">here</a>.
+The newest version of GitX is 0.1. This version can be downloaded from <a href="http://frim.frim.nl/GitXStable.app.zip">here</a>.
+
+A recent (unstable) version can be downloaded from <a href="http://frim.frim.nl/GitX.app.zip">here</a>.
 
 After you have started it once, you can install the command-line tool through the menu (GitX->Enable Terminal Usage…). This will install a "gitx" binary in /usr/bin.
 
