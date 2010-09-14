@@ -9,6 +9,10 @@ I would like the default view upon starting gitx to be a view of ALL branches so
 
 
 <br>
+
+* I would like to see translations, and i would also help on the german translation as well, though i haven't done any translation on mac os x apps, so i would've to read some stuff before helping out --[Kellertuer]
+
+<br>
 * Possibility to collapse commits in history view that are neither merge nor branch points so I have a better overview over merge status. "Uwe Mesecke":http://www.github.com/umesecke
 * I'd like to see both the selected branch _and_ the branch it is tracking in the history view.
 
