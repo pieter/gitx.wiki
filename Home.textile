@@ -31,6 +31,7 @@ You can help in a couple of ways:
 * Start developing! Just clone the source and let me know what you made
 * Help out without developing. You don't need to know Objective-C to help. Here are a few things you can do:
 ** Create a nice icons.
+** Create nice color schemes. The current colors for labels suck. Just give me some color numbers and I'll change them. The same goes for the branch line colors
 ** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do.
 ** Create interface mockups if you have a better idea.
 ** Fix some of the graphing code
