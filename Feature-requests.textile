@@ -10,6 +10,10 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* Toolbar button (+keyboard shortcut) to show/hide history view (e.g. the top panel) to have more screen space when reading the diff. [pschella]
+
+* External diff shortcut (either keyboard, menu or both) which opens an external diff tool (probably opendiff / FileMerge by default). [pschella]
+
 * Allow copy/paste from diff view
 
 * QuickView on files in commit log view -- this would be very helpful for binary file viewing
