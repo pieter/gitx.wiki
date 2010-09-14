@@ -2,7 +2,7 @@ GitX is a Git history viewer (like gitk) for OS X.
 
 h2. Download
 
-The newest version of GitX is 0.4. This version can be downloaded from <a href="http://github.s3.amazonaws.com/downloads/pieter-GitX/GitXStable.app.zip">here</a>. To see what has changed, read the [[ReleaseNotes]].
+The newest version of GitX is 0.4. This version can be downloaded from <a href="http://frim.frim.nl/GitXStable.app.zip">here</a>. To see what has changed, read the [[ReleaseNotes]].
 
 After you have started it once, you can install the command-line tool through the menu (GitX->Enable Terminal Usage…). This will install a "gitx" binary in /usr/bin.  <b>Note that you have to reinstall the command-line tool after upgrading to 0.3!</b>.
 
