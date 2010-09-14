@@ -1,5 +1,1 @@
-Unfortunately, there are not analogues of this interface for Windows. Whether it is possible gitx to do under Windows
-
-- This doesn't seem like a particularly sensible thing to do - GitX is almost entirely based on Cocoa, so a Windows port would pretty much be a rewrite, thus it would be better to start a fresh, which would allow you to design things in a more Window'ish manner.. - dbr
-
-- Maybe it is possible to use "Cocotron":http://www.cocotron.org/ - vgrichina
+This page needs to be deleted.
