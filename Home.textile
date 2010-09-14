@@ -1,1 +1,5 @@
-Welcome to the gitx wiki!
+GitX is a more native clone of Gitk for OS X.
+
+Screenshot:
+
+<img src="http://ss.frim.nl/==780" />
