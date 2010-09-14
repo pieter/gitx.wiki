@@ -10,6 +10,8 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* Preference to always show "All branches" when starting GitX - "rajiv":http://github.com/rajiv/
+
 * Ignore certain branches on request. best configured via a per repository config file (idea: i keep issues of my project in the same repo but do not want to have them always intertwined with my line of development in gitx).
 
 * Run git hooks, especially creating commit message [toy]
