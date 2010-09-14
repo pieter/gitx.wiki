@@ -8,8 +8,6 @@ h3. Open Ideas
 
 * External diff shortcut (either keyboard, menu or both) which opens an external diff tool (probably opendiff / FileMerge by default). [pschella]
 
-* QuickView on files in commit log view -- this would be very helpful for binary file viewing
-
 * Add proper stash listing and diffing, as well as save/pop/apply/drop. I'm fine with only supporting conflict-free stash operations. Ideally should be able to --patch with `git stash save` - "ljharb":http://github.com/ljharb
 
 * When viewing the history of a single file, allow diffing of non-consecutive commits by selecting two commits in the History View. - [jzinn]
