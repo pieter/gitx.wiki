@@ -15,6 +15,7 @@ h2. Features
 * Nice Aqua interface
 * Quickly search for any commit subject / author
 * Explore tree of any revision
+* QuickLook any file in any revision!
 * Double click file in tree to open that version
 
 h2. Screenshots
