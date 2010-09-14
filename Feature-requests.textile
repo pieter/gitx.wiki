@@ -8,8 +8,6 @@ h3. Open Ideas
 
 * External diff shortcut (either keyboard, menu or both) which opens an external diff tool (probably opendiff / FileMerge by default). [pschella]
 
-* Add proper stash listing and diffing, as well as save/pop/apply/drop. I'm fine with only supporting conflict-free stash operations. Ideally should be able to --patch with `git stash save` - "ljharb":http://github.com/ljharb
-
 * When viewing the history of a single file, allow diffing of non-consecutive commits by selecting two commits in the History View. - [jzinn]
 
 * Track changes to the folders/files in the repository (using fsevents or kqueue) and do a "refresh" in response to them. - [uliwitness]
