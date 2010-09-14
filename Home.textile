@@ -31,5 +31,5 @@ You can help in a couple of ways:
 ** Create a nice icons.
 ** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do.
 ** Create interface mockups if you have a better idea.
-** Give a nice algorithm that calculates how to draw the lines like Gitk
-* Use it and file bugs. If I don't hear about it, I won't fix it :)
+** Fix some of the graphing code
+* Use it and [[BUGS file bugs]]. If I don't hear about it, I won't fix it :)
