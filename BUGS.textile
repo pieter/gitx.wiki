@@ -1,7 +1,9 @@
 * After reordering a commit list, it's impossible to get the graph back
 * Refreshing doesn't refresh the position of the labels
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
+
 * Problems launching gitx from terminal
+
 <pre> 
 $ gitx
 2008-09-16 11:01:46.129 gitx[376:10b] *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '[NOTE: this exception originated in the server.]
