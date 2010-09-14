@@ -1,6 +1,5 @@
 h3. Major features
 
-* Git-GUI like (commit) behaviour
 * Diff between any two commits / files
 * Add a clone GUI / add support for git:// links
 
