@@ -1,8 +1,20 @@
 Put your ideas below (new ones at the top). Please have a look at the "GitXLighthouse-Tracker":http://gitx.lighthouseapp.com/projects/17830-gitx first to see if your feature hasn't been requested already.
 
+If you add a feature here, please add your name or github username, as the wiki currently lacks any decent history information.
+
 h3. Open Ideas
 
+* Cmd+f find-in-diff/raw-file [dbr]
+
+<br>
+
+* Search for strings added/removed like gitk. [adamfranco]
+
+<br>
+
 * A simple repo manager would also be nice. Just a seperate window you could open to quickly access all your common repos. Something like Twitterrific would be more awesome of course ;) On the same note perhaps some kind of Quicksilver integration.
+
+<br>
 
 * In the History > Tree view, I would love a way to trace a file’s history for the current branch. So when you select a file it would show the file in its current state (like it does now). Then there would be a button to see a diff of the last commit (ie current state vs state before last commit was applied). Then from there you could hit the button again to see a diff of the commit before that and so on. -"Phil Huibonhoa":http://github.com/phuibonhoa
 
@@ -21,6 +33,16 @@ h3. Open Ideas
 <br>
 
 * On the commit view, the ability to show the entire file would be very handy. I tend to end up working on files that are code exported from a system that are very repetitive. So even with the context at the highest setting it's often hard to see where the changes are taking place. I suppose another "fix" would be just doubling or tripling the maximum value of the context. -- "drewish":http://github.com/drewish
+
+h3 Unlikely
+
+* Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
+** I don't really like this. If you want to change the commit, just amend it and remove the accidentally commited files. ~Pieter
+
+<br>
+
+* Produce graphs similar to those on github (language pie, impact, punch card)
+** This is a funny gimmick, but is not as useful as all of the other features, which is why I'm hestitant to add it. ~Pieter
 
 h3. Obsolete
 
