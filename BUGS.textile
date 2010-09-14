@@ -1,5 +1,5 @@
 * After reordering a commit list, it's impossible to get the graph back
-* Still issues with graphs. Try graphing git's git repository. There should only be one lane at the initial revision. (git://git.kernel.org/pub/scm/git/git.git)
+* Still issues with graphs. Try graphing git's git repository. There should only be one lane at the initial revision. (git://git.kernel.org/pub/scm/git/git.git) [Fixed in 0ab2d8476236542caeb35d54fcc42d12cee5143f|]
 h1. Finished
 
 * Graphs sometimes draw lines incorrectly
