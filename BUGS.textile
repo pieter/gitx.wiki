@@ -1,4 +1,14 @@
-Bugs can be reported at <a href="http://gitx.lighthouseapp.com/projects/17830-gitx">Lighthouse</a>. I hope that works correctly. If you have trouble  in filing a bug there, you can put it on this page instead. Please make sure that your bug hasn't already been reported (check "solved" bugs as well).
+Bugs should be reported through <a href="http://gitx.lighthouseapp.com/projects/17830-gitx">Lighthouse</a>. If you have trouble filing a bug there, you can put it on this page instead. Please make sure that your bug hasn't already been reported (check "solved" bugs as well).
+
+h3. To report a bug please include the following information:
+
+ * *Component of GitX* the bug occurs in (i.e.: history-view, commit-view, command-line-tool, etc)
+ * *GitX version* you're using
+ * *git version* you're using
+ * *MacOS X* version
+ * (If known) last GitX version that worked for you
+ * (If possible) link to the repository that causes the bug
+ * (If possible) commit that introduced the error (lucky guess or git bisect both work)
 
 h2. Common bugs / solutions
 
