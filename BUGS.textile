@@ -26,6 +26,32 @@ lrwxr-xr-x    1 root   wheel           46 Sep 16 10:54 gitx -> /Applications/Git
 
 bq. I can't really debug this without more information. Can you look in your Console log for more debug information? Does git work if you start it from the Finder? How about using 'gitx' while it's already running? Do you have any other (older?) copies of GitX somewhere?
 
+<pre>
+9/17/08 5:23:49 PM GitX[5295] Quick Look loaded! 
+9/17/08 5:23:49 PM GitX[5295] Error loading /Library/InputManagers/Inquisitor/Inquisitor.bundle/Contents/MacOS/Inquisitor:  dlopen(/Library/InputManagers/Inquisitor/Inquisitor.bundle/Contents/MacOS/Inquisitor, 265): no suitable image found.  Did find:
+ /Library/InputManagers/Inquisitor/Inquisitor.bundle/Contents/MacOS/Inquisitor: GC capability mismatch 
+9/17/08 5:23:49 PM GitX[5295] Starting `cmd /usr/bin/which git` in dir (null) 
+9/17/08 5:23:49 PM GitX[5295] Could not find a git binary! 
+9/17/08 5:23:54 PM GitX[5295] Starting `cmd  rev-parse --is-bare-repository` in dir /Users/myname/Projects/gitrepo 
+9/17/08 5:23:54 PM gitx[5299] *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '[NOTE: this exception originated in the server.]
+launch path not accessible' 
+9/17/08 5:23:54 PM gitx[5299] Stack: (
+    2493464907,
+    2521039099,
+    2493463665,
+    2475751254,
+    2475749113,
+    2493487530,
+    2493487634
+) </pre>
+
+When I type in which git, here is what I get:
+
+<pre>
+$ which git
+/usr/local/bin/git
+</pre>
+
 h1. Finished
 
 * Graphs sometimes draw lines incorrectly
