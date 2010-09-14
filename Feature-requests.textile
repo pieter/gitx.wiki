@@ -37,6 +37,7 @@ I would like the default view upon starting gitx to be a view of ALL branches so
 <br>
 
 * In the History > Tree view, I would love a way to trace a file’s history for the current branch. So when you select a file it would show the file in its current state (like it does now). Then there would be a button to see a diff of the last commit (ie current state vs state before last commit was applied). Then from there you could hit the button again to see a diff of the commit before that and so on. -"Phil Huibonhoa":http://github.com/phuibonhoa
+** seconded. basically, a way to show a "git log -p" for any file in the tree view would be very handy. - "tom hirashima":http://github.com/thirashima
 
 <br>
 
