@@ -1,9 +1,7 @@
 h3. Major features
 
-* Git-GUI like behaviour
-* Repository list
+* Git-GUI like (commit) behaviour
 * Diff between any two commits / files
-* Ability to look past where master points (i.e. if you do a remote update)
 
 h3. Smaller features
 
@@ -17,6 +15,4 @@ h3. Smaller features
 h3. Smallest / Bug features
 
 * Use a ValueTransformer for date string display
-* Fix parent walking in PBWebGit (currently disabled)
 * Use a persistent cat-file pipe
-* About page has default __company__ [dbr]
