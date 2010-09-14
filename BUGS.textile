@@ -1,4 +1,5 @@
 * After reordering a commit list, it's impossible to get the graph back
+* Refreshing doesn't refresh the position of the labels
 h1. Finished
 
 * Graphs sometimes draw lines incorrectly
