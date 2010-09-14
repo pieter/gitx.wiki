@@ -10,8 +10,6 @@ h3. Open Ideas
 
 * Track changes to the folders/files in the repository (using fsevents or kqueue) and do a "refresh" in response to them. - [uliwitness]
 
-* honor the "commit.template" config variable
-
 * Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox).  Make sure it works for 3-fingered swipes on a MacBook, too. - [rwest]
 
 * Make GitX keyboard navigatable. - "niko":http://github.com/niko/; +1 from "josh":http://github.com/treelinelabs and "cypok":http://github.com/cypok
