@@ -51,7 +51,7 @@ h3. Open Ideas
 
 * If the Application is installed in the Homefolder and there is a $HOME/bin folder, install the 'gitx' command line support there, not at /usr/local/bin -- [zeisss]
 
-* Make GitX keyboard navigatable. - "niko":http://github.com/niko/; +1 from "josh":http://github.com/treelinelabs
+* Make GitX keyboard navigatable. - "niko":http://github.com/niko/; +1 from "josh":http://github.com/treelinelabs and "cypok":http://github.com/cypok
 (As far as I can tell) these shortcuts are missing:
 ** In 'History' view: switching panes
 ** In 'Commit' view: switching panes, staging files, unstaging files
