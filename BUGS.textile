@@ -1,4 +1,4 @@
-Bugs should be reported through <a href="http://gitx.lighthouseapp.com/projects/17830-gitx">Lighthouse</a>. If you have trouble filing a bug there, you can put it on this page instead. Please make sure that your bug hasn't already been reported (check "solved" bugs as well).
+Bugs should be reported through <a href="http://gitx.lighthouseapp.com/projects/17830-gitx">Lighthouse</a>. Please make sure that your bug hasn't already been reported (check "solved" bugs as well).
 
 h3. To report a bug please include the following information:
 
@@ -13,7 +13,7 @@ h3. To report a bug please include the following information:
 h2. Common bugs / solutions
 
 * GitX displays commits weird/broken since upgrading to v0.6
-** Please try upgrading your git version to &ge; v1.5.6.
+** Please try upgrading your git version to ≥ v1.5.6.
 
 h2. Finding/Fixing bugs yourself
 
@@ -26,17 +26,3 @@ So, you know your way around Objective-C and/or JavaScript a little and think yo
 * If something was fixed by someone else, or if your patch for some reason is obsolete/unwanted, it would be nice of you to clean up your GitHub-branches, so as not to clutter the network-view.
 
 So, to repeat: It already helps if you isolated the bug (be it by commit or by specific line/revision) but don't know how to fix it.
-
-h2. Bug: Commit message with ^A wreaks havoc in history-view.
-
-GitX: 0.7.1
-OS X: 10.6.2
-git: 1.6.4.2
-
-Inadvertently, I've created a commit that has ^A (ASCII 01) in the message.
-It results in the history-view being completely out of whack (see <a href="http://dl.dropbox.com/u/329468/ctrl-a-in-commit.png">screenshot</a>)
-Also see the @git log@ output.
-<pre>commit f0f550a39badf12667cf292639fa95693bc8926b
-Author: Pieter de Bie <pdebie@ai.rug.nl>
-Date:   Fri Oct 2 10:19:14 2009 +0200
-    Bats^A</pre>
