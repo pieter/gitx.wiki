@@ -32,4 +32,4 @@ You can help in a couple of ways:
 ** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do.
 ** Create interface mockups if you have a better idea.
 ** Fix some of the graphing code
-* Use it and [[BUGS file bugs]]. If I don't hear about it, I won't fix it :)
+* Use it and [[file bugs|BUGS]]. If I don't hear about it, I won't fix it :)
