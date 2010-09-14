@@ -9,7 +9,7 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
-* Greater flexibility in diff format:  character by character diffs, ignore whitespace diffs and wrap long lines in particular.  This will make gitx much more useful for managing plain text (i.e. prose) repositories- singingfish: http://github.com/singingfish
+* Greater flexibility in diff format:  character by character diffs, ignore whitespace diffs and wrap long lines in particular.  This will make gitx much more useful for managing plain text (i.e. prose) repositories -   (note that http://gitx.lighthouseapp.com/projects/17830/tickets/161-feature-request-make-diff-output-switchable-to-color-words is a part duplicate of this request) [singingfish]
 
 * Add a preference so that GitX shows "All (local) branches" on startup. - "Kevin McDonagh":http://www.github.com/kevinmcdonagh
 ** Good idea. In the meantime, if you start from Terminal, use "gitx --all" - [heipei]
