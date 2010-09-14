@@ -1,4 +1,4 @@
-Feature requests, like bugs, belong at "Lighthouse":http://gitx.lighthouseapp.com/projects/17830-gitx. This page is here for purely historical reasons.
+Feature requests, like bugs, belong at "Lighthouse":http://gitx.lighthouseapp.com/projects/17830-gitx. This page is here for purely historical reasons. If you once had a feature request here, and it is still alive, it is at Lighthouse.
 
 h3. Open Ideas
 
