@@ -1,5 +1,4 @@
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
-* (clj) The diff of the initial commit of GitX is broken. (launch GitX on its own repos, select Initial Commit, press V)  It does not render properly.
 * (clj) When sorting by author or date, the branch-map correctly disappears, it is however not possible to get it back without switching to another branch or going to the commit view and back.
 * (clj) There is a very very tiny white space between each segment of the lines on the tube-map its in the very center of each cell (where the circle would normally be drawn), and its not a white pixel, but a slightly lighter pixel than the rest. 
 * (clj) There is no help for the commandline gitx tool.
@@ -11,6 +10,7 @@ h2. Triaged
 
 h2. Finished
 
+* (clj) The diff of the initial commit of GitX is broken. (launch GitX on its own repos, select Initial Commit, press V)  It does not render properly. [PB: Works for me]
 * (clj) The colour of the branch-map changes when hitting reload, always, even when there are no actual changes in what is being drawn.
 * (clj) Sorting by subject does not work, should it? And if not, should it sort it in the order used when the branch-map is displayed (and ensure that the branch-map is redisplayed).
 * After completing a commit and switching back to the graph, the graph isn't updated with the new commit information.
