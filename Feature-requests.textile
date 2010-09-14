@@ -8,6 +8,7 @@ h3. Commonly requested features
 * Recently-used-repositories view/start-screen - This is in the TODO as well - [heipei]
 
 h3. Open Ideas
+* be able to do `gitx long/path/to/myapp` instead of `cd long/path/to/myapp; gitx`  This would make it more like other CLI editor launcher scripts.  -- [bcarpenter]
 
 * Greater flexibility in diff format:  character by character diffs, ignore whitespace diffs and wrap long lines in particular.  This will make gitx much more useful for managing plain text (i.e. prose) repositories -   (note that http://gitx.lighthouseapp.com/projects/17830/tickets/161-feature-request-make-diff-output-switchable-to-color-words is a part duplicate of this request) [singingfish]
 
@@ -31,6 +32,7 @@ h3. Open Ideas
 
 * Store the last 5-10 commit messages so they can easily be reused. - Ben Carpenter (ben @ bencarpenter.org)
 ** The question remains whether 5-10 should be stored in general or for each repo (harder) - [heipei]
+*** I'm fine with 'in general.'  I think that is beneficial enough. -- Ben Carpenter (ben @ bencarpenter.org) [bcarpenter]
 
 * Font / Font-size preference - "Matt Darby":http://github.com/mdarby
 
