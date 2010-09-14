@@ -29,6 +29,7 @@ h3. Open Ideas
 ** In 'History' view: switching panes
 ** In 'Commit' view: switching panes, staging files, unstaging files
 *** In the "Unstaged changes for #{file}" view: selecting hunks, staging hunks, unstaging hunks
+*** Cmd-Return or similar invokes the Commit action
 
 * Support for remotes (e.g. push, fast-forward-pull)
 
