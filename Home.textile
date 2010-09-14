@@ -32,7 +32,7 @@ You can help in a couple of ways:
 * Start developing! Just clone the source and let me know what you made
 * Help out without developing. You don't need to know Objective-C to help. Here are a few things you can do:
 ** Create nice color schemes. The current colors for the labels, the branch lines and the diff view could be improved
-** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do. [[Here|WorkingOnHTML]]'s a description to get you started.
+** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do. [[Here|WorkingOnHTML]] is a description to get you started.
 ** Create interface mockups if you have a better idea.
 * Use it and [[file bugs|BUGS]]. If I don't hear about it, I won't fix it :)
 
