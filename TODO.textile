@@ -1,5 +1,3 @@
-h2. TODO list
-
 h3. Major features
 
 * Gitk-like graph
