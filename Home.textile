@@ -32,6 +32,10 @@ Commit View:
 
 h2. Helping out
 
+
+NOTE: on 10/10 I rebased the code from 10/04 and on because I accidentally committed a zip.
+Please rebase your branches if necessary.
+
 You can help in a couple of ways:
 
 * Start developing! Just clone the source and let me know what you made
