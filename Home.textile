@@ -1,17 +1,12 @@
-GitX is a git GUI specifically for Mac OS X. It currently features a history viewer much like gitk and a commit GUI like git gui. But then in silky smooth OS X style!
-
+*GitX* is a git GUI specifically for Mac OS X. It currently features a history viewer much like gitk and a commit GUI like git gui. But then in silky smooth OS X style! User-relevant information can be found on the <a href="http://gitx.frim.nl">GitX Homepage</a>.
 h2. Download
 
-The newest version of GitX is 0.6. This version can be downloaded from <a href="http://gitx.frim.nl/Downloads/GitXStable.app.zip">here</a>. 
-
-h2. Screenshots, movies, etc
-
-These, and more, can be found on the <a href="http://gitx.frim.nl">GitX Homepage</a>.
+* The *newest version* of GitX is 0.6.1. This version can be downloaded from <a href="http://gitx.frim.nl/Downloads/GitXStable.app.zip">here</a>. 
+* The *development head* can be found "here":http://github.com/pieter/gitx/tree/master. You'll need XCode to build GitX. If you're adventurous, you could try out other people's forks as well.
 
 h2. Helping out
 
 You can help in a couple of ways:
-
 * *Start developing!* Just clone the source and let me know what you made. Before you do, do please read [[Submitting Changes]]
 * *Help out* without developing. You don't need to know Objective-C to help. Here are a few things you can do:
 ** Create nice color schemes. The current colors for the labels, the branch lines and the diff view could be improved
