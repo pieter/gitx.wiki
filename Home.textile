@@ -2,7 +2,7 @@ GitX is a more native clone of Gitk for OS X.
 
 h2. Download
 
-The newest version of GitX is 0.2. This version can be downloaded from <a href="http://frim.frim.nl/GitXStable.app.zip">here</a>. To see what has changed, read the [[ReleaseNotes]].
+The newest version of GitX is 0.2.1. This version can be downloaded from <a href="http://frim.frim.nl/GitXStable.app.zip">here</a>. To see what has changed, read the [[ReleaseNotes]].
 
 A recent (unstable) version can be downloaded from <a href="http://frim.frim.nl/GitX.app.zip">here</a>.
 
