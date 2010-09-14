@@ -3,16 +3,16 @@ h3. Major features
 * Git-GUI like behaviour
 * Repository list
 * Diff between any two commits / files
-* -Show Tags and current branch locations (like gitk or qgit)-
-* -Show remote branches-
 * Ability to look past where master points (i.e. if you do a remote update)
 
 h3. Smaller features
 
-* Graph colours
-* Nicer label colours. These two should be easy and are a nice way to start contributing.
 * Nicer diff display
 * Cmd+f find-in-diff/raw-file [dbr]
+* Show correct graphs with graph limiting
+** Currently, the graph is borked when loading commits with graph limiting, because gitx can't find the parents. So, either
+*** Don't display the graph when limiting (easy)
+*** Do what gitk does (hard): For each parent that can't be found, exec a git rev-list --first-parent --max-count=1 PARENT_HASH -- LIMITING and rewrite the parent to use that response
 
 h3. Smallest / Bug features
 
