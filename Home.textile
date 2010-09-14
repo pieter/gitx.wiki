@@ -28,7 +28,7 @@ History View:
 Commit View:
 <img src="http://ss.frim.nl/==892" />
 
-* <a href="http://frim.frim.nl/GitX6.mov">There is also a movie showing most features</a>
+* <a href="http://frim.frim.nl/GitX6.mov">There is also an old screencast showing some features</a>
 
 h2. Helping out
 
