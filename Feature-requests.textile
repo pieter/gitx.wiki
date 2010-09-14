@@ -28,8 +28,3 @@ h3. Open Ideas
 ** In 'Commit' view: switching panes, staging files, unstaging files
 *** In the "Unstaged changes for #{file}" view: selecting hunks, staging hunks, unstaging hunks
 *** Cmd-Return or similar invokes the Commit action
-
-* be able to view the history of a specific blob or tree - this is very useful when I am debugging a merge and need to see how something changed -- [danlucraft]
-
-* Remember file selection for tree view, add back/forward-buttons above it and make it show not just the current file but a diff to the previous version as well. Basically a "git log -p" for any file/dir in the tree. - "Phil Huibonhoa":http://github.com/phuibonhoa and "tom hirashima":http://github.com/thirashima
-** Yes, that is certainly something we do need and high on my wish-list as well - [heipei]
