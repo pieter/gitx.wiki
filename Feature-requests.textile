@@ -83,5 +83,3 @@ h3. Open Ideas
 
 * Font / Font-size preference - "Matt Darby":http://github.com/mdarby
 
-* Show diffs in commit-view with the whole file as context (like calling diff with -U999999...) - "drewish":http://github.com/drewish
-
