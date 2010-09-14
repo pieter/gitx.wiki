@@ -1,4 +1,6 @@
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
+* Clicking Commit then History adds an additional [History | Commit] Toolbar item on other open windows.
+* On the first commit in a project there is a line below the circle pointing to before the initial commit (It should be removed). There is no line pointing to the future on the most recent commit however.
 
 h2. Triaged
 
