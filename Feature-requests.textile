@@ -2,8 +2,6 @@ Feature requests, like bugs, belong at "Lighthouse":http://gitx.lighthouseapp.co
 
 h3. Open Ideas
 
-* Also, show me a list of `git branch --contains 123` output while I'm viewing commit 123, right under the list of Parent commits.
-
 * External diff shortcut (either keyboard, menu or both) which opens an external diff tool (probably opendiff / FileMerge by default). [pschella]
 
 * When viewing the history of a single file, allow diffing of non-consecutive commits by selecting two commits in the History View. - [jzinn]
