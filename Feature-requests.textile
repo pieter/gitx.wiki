@@ -2,10 +2,6 @@ Put your ideas below (new ones at the top). Please have a look at the "GitXLight
 
 If you add a feature here under "Open ideas", please add your name or github username, as the wiki currently lacks any decent history information.
 
-h3. Commonly requested features
-
-* Push/pull/merge - This is not your simple feature-request but rather a fundamental change to GitX, UI-wise as well as design-wise. Rest assured it is on the TODO-list for the future. - [heipei]
-
 h3. Open Ideas
 
 * Optional list of consistently-left-justified branches. My dev team has the shared branches "live", "master" and "dev" and I'd like a preference that allows me to specify that their branch lines always be the leftmost 3 in that order. I.e., if `git branch --contains 123` emits "live", that commit's circle should be to the left of all other branch lines; otherwise, if it emits "master", to the left of all other branches except live, etc. (If, say, master forks and then remerges with itself, those lines should share a color and stay between live's and dev's.) This would make it much easier to track shared vs. personal branches long-term, without having to follow lines with my finger.
