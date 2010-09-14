@@ -1,6 +1,7 @@
 * After reordering a commit list, it's impossible to get the graph back
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
 * in HTML view of commit messages, this.header and this.message need to have escapeHTML() run on them in case the message contains HTML elements
+* when you have more than one window/repository open, clicking on ( H | C ) switches the view in all windows, not just the current window.
 
 h2. Triaged
 
