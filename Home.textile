@@ -8,7 +8,7 @@ A recent version can be downloaded from <a href="http://frim.frim.nl/GitX.app.zi
 
 h2. Screenshots
 
-<img src="http://ss.frim.nl/==791" />
+<img src="http://ss.frim.nl/==792" />
 
 * <a href="http://frim.frim.nl/GitX4.mov">There is also a movie showing most features</a>
 
