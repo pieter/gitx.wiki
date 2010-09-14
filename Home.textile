@@ -2,7 +2,7 @@ GitX is a git GUI specifically for Mac OS X. It currently features a history vie
 
 h2. Download
 
-The newest version of GitX is 0.4.1. This version can be downloaded from <a href="http://frim.frim.nl/GitXStable.app.zip">here</a>. 
+The newest version of GitX is 0.4.1. This version can be downloaded from <a href="http://gitx.frim.nl/Downloads/GitXStable.app.zip">here</a>. 
 
 h2. Screenshots, movies, etc
 
