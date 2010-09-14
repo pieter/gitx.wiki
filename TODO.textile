@@ -1,3 +1,7 @@
+h2. Use of this wiki page.
+
+There's some misunderstanding between the use of this page and the [[Feature Requests]] page. I use this page as my own Todo list, with thinks that I (Pieter) might want to implement myself in the future (though anyone is welcome to pick one of these things and implement them). If you'd like to see new features, please add them to the [[Feature Requests]] page instead. Thanks.
+
 h3. Major features
 
 * Diff between any two commits / files
@@ -7,10 +11,6 @@ h3. Smaller features
 
 * Display SHA1 hashes as a column in the commit log list
 * Link commits in messages
-* Cmd+f find-in-diff/raw-file [dbr]
-* Search for strings added/removed like gitk. [adamfranco]
-* Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
-* Produce graphs similar to those on github (language pie, impact, punch card)
 
 h3. Smallest / Bug features
 
