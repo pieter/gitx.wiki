@@ -1,5 +1,7 @@
 * After reordering a commit list, it's impossible to get the graph back
 * Refreshing doesn't refresh the position of the labels
+* When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
+
 h1. Finished
 
 * Graphs sometimes draw lines incorrectly
