@@ -2,7 +2,7 @@ GitX is a more native clone of Gitk for OS X.
 
 h2. Downloads
 
-A recent version can be downloaded from <a href="http://frim.frim.nl/GitX.app.zip">here</a>. 
+A recent version can be downloaded from <a href="http://frim.frim.nl/GitX.app.zip">here</a>. There's also <a href="http://frim.frim.nl/GitX_with_grapher.app.zip">a preview</a> for a version with grapher.
 
 After you have started it once, you probably want to make a bash alias / shell script:
 
