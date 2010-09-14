@@ -1,6 +1,6 @@
 
-
 h3. Getting started
+
 It's probably easiest to download the 'unstable' release from the [[Frontpage|Home]] (or directly at [http://frim.frim.nl/GitX.app.zip] ).
 
 To get the raw source of the current HTML view, you can press the 'c' key to copy the source code to the pasteboard. Then, right-click on GitX, and select "Show Package Contents". In the bundle you will find some .js, .css and .html files that make up most of GitX. You can copy these files and use them together with the raw source you just copied.
