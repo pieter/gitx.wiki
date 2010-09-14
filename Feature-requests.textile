@@ -37,7 +37,7 @@ h3. Open Ideas
 
 * honor the "commit.template" config variable
 
-* Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox) - [rwest]
+* Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox).  Make sure it works for 3-fingered swipes on a MacBook, too. - [rwest]
 
 * Ignore the files listed in .gitignore in the listing of changed files. - [jammon]
 
