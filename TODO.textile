@@ -17,6 +17,7 @@ h3. Smaller features
 * Produce graphs similar to those on github (language pie, impact, punch card)
 * Multiple selection in commit window (i.e. shift-click a range of files to stage)
 * Disable integration to other services (for now Gist and Gravatar) [dlundqvist (based on cj/preferences branch)]
+* Respond to drag action (open) on application icon
 
 h3. Smallest / Bug features
 
