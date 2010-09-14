@@ -105,8 +105,3 @@ h3. Open Ideas
 * In Commit View, discarding unversioned files should delete them, instead of just doing nothing.
 
 * Add another option for loading Users Photo from Local Addressbook instead of Gravatar [zeisss]
-
-h3. Obsolete
-
-* A place to easy set the author informations, name and email.
-** This can be done in ~/.gitconfig.
