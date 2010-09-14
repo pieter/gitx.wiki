@@ -10,13 +10,9 @@ These, and more, can be found on the <a href="http://gitx.frim.nl">GitX Homepage
 
 h2. Helping out
 
-
-NOTE: on 10/10 I rebased the code from 10/04 and on because I accidentally committed a zip.
-Please rebase your branches if necessary.
-
 You can help in a couple of ways:
 
-* Start developing! Just clone the source and let me know what you made
+* Start developing! Just clone the source and let me know what you made. Before you do, do please read [[Submitting Changes]]
 * Help out without developing. You don't need to know Objective-C to help. Here are a few things you can do:
 ** Create nice color schemes. The current colors for the labels, the branch lines and the diff view could be improved
 ** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do. [[Here|WorkingOnHTML]] is a description to get you started.
