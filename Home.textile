@@ -8,6 +8,10 @@ After you have started it once, you probably want to make a bash alias / shell s
 
     open -b nl.frim.GitX
 
+That is, in your .bash_profile add:
+
+    alias gitx="open -b nl.frim.GitX"
+
 h2. Features
 
 * Show pretty information for any revision
