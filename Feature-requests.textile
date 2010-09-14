@@ -16,7 +16,7 @@ h3. Open Ideas
 
 * Put a space between refs in the commit header. Right now if a commit has "Refs: a/foo origin/a/foo", double-clicking the word "origin" highlights "foo origin".
 
-* Toolbar button (+keyboard shortcut) to show/hide history view (e.g. the top panel) to have more screen space when reading the diff. [pschella]
+* Toolbar button (+keyboard shortcut) to show/hide commit log list view (e.g. the top panel) to have more screen space when reading the diff. [pschella]
 ** Idea for keyboard shortcut: cmd-shift-E (to match the similar command in Xcode) - [kelan]
 
 * External diff shortcut (either keyboard, menu or both) which opens an external diff tool (probably opendiff / FileMerge by default). [pschella]
