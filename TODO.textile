@@ -10,7 +10,7 @@ h3. Smaller features
 * Cmd+f find-in-diff/raw-file [dbr]
 * Search for strings added/removed like gitk. [adamfranco]
 * change the font in the diff view, or make it antialiased. [elan]
-* Use rename detection when showing diffs
+* Use rename detection when showing diffs [heipei]
 * Show a full diff of staged changes before allowing the commit (to reduce the number of accidentally commited files)
 * Produce graphs similar to those on github (language pie, impact, punch card)
 * Multiple selection in commit window (i.e. shift-click a range of files to stage)
