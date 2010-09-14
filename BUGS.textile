@@ -1,1 +1,1 @@
-Bugs can be reported at http://gitx.lighthouseapp.com/projects/17830-gitx . I hope that works correctly. If you have trouble  in filing a bug there, you can put it on this page instead.
+Bugs can be reported at <a href="http://gitx.lighthouseapp.com/projects/17830-gitx">Lighthouse</a>. I hope that works correctly. If you have trouble  in filing a bug there, you can put it on this page instead.
