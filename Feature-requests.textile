@@ -1,11 +1,1 @@
 Feature requests, like bugs, belong at "Lighthouse":http://gitx.lighthouseapp.com/projects/17830-gitx. This page is here for purely historical reasons. If you once had a feature request here, and it is still alive, it is at Lighthouse.
-
-h3. Open Ideas
-
-
-* Make GitX keyboard navigatable. - "niko":http://github.com/niko/; +1 from "josh":http://github.com/treelinelabs and "cypok":http://github.com/cypok
-(As far as I can tell) these shortcuts are missing:
-** In 'History' view: switching panes
-** In 'Commit' view: switching panes, staging files, unstaging files
-*** In the "Unstaged changes for #{file}" view: selecting hunks, staging hunks, unstaging hunks
-
