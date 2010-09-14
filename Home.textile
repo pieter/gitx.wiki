@@ -11,3 +11,7 @@ h2. Screenshots
 <img src="http://ss.frim.nl/==791" />
 
 * <a href="http://frim.frim.nl/GitX4.mov">There is also a movie showing most features</a>
+
+h2. Contact
+
+You can add feature requests and comments to this page.
