@@ -6,6 +6,7 @@ h3. Major features
 h3. Smaller features
 
 * Nicer diff display
+* Index of changed files above diff viewer.
 * Cmd+f find-in-diff/raw-file [dbr]
 * Show correct graphs with graph limiting
 ** Currently, the graph is not displayed when loading commits with graph limiting, because gitx can't find the parents. Do what gitk does: For each parent that can't be found, exec a git rev-list --first-parent --max-count=1 PARENT_HASH -- LIMITING and rewrite the parent to use that response
@@ -14,3 +15,4 @@ h3. Smallest / Bug features
 
 * Use a ValueTransformer for date string display
 * Use a persistent cat-file pipe
+* Remember window size.
