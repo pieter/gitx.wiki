@@ -31,7 +31,5 @@ h3. Open Ideas
 
 * be able to view the history of a specific blob or tree - this is very useful when I am debugging a merge and need to see how something changed -- [danlucraft]
 
-* Greater flexibility in diff format:  character by character diffs, ignore whitespace diffs and wrap long lines in particular.  This will make gitx much more useful for managing plain text (i.e. prose) repositories -   (note that http://gitx.lighthouseapp.com/projects/17830/tickets/161-feature-request-make-diff-output-switchable-to-color-words is a part duplicate of this request) [singingfish]
-
 * Remember file selection for tree view, add back/forward-buttons above it and make it show not just the current file but a diff to the previous version as well. Basically a "git log -p" for any file/dir in the tree. - "Phil Huibonhoa":http://github.com/phuibonhoa and "tom hirashima":http://github.com/thirashima
 ** Yes, that is certainly something we do need and high on my wish-list as well - [heipei]
