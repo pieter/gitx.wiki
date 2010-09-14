@@ -10,7 +10,6 @@ h3. Smaller features
 
 * Graph colours
 * Nicer diff display
-* Shortcut to jump to search field (Cmd+alt+F would be best, as it's what Safari uses) [dbr]
 * Cmd+f find-in-diff/raw-file [dbr]
 
 h3. Smallest / Bug features
