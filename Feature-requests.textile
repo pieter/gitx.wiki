@@ -44,6 +44,12 @@ h3. Open Ideas
 
 * GitX hangs on limited or disfunctional internet connection. I guess this is related to the gravatar support. It would if gravatar images where loaded aynchronously, such that these fails don't block GitX. [schmidt]
 
+* Make GitX keyboard navigatable. "niko":http://github.com/niko/
+(As far as I can tell) these shortcuts are missing:
+** In 'History' view: switching panes
+** In 'Commit' view: switching panes, staging files, unstaging files
+*** In the "Unstaged changes for #{file}" view: selecting hunks, staging hunks, unstaging hunks
+
 h3. Obsolete
 * In Commit View, the option to stage a single line (from the contextual menu), and/or (even better) an equivalent to the git add --interactive option of "s - split the current hunk into smaller hunks" [dbr]
 ** Will be in 0.7 - [heipei]
