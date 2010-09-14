@@ -10,9 +10,9 @@ h3. Smaller features
 * Cmd+f find-in-diff/raw-file [dbr]
 * Search for strings added/removed like gitk. [adamfranco]
 * change the font in the diff view, or make it antialiased. [elan]
+* Use rename detection when showing diffs
 
 h3. Smallest / Bug features
 
 * Use a ValueTransformer for date string display
 * Use a persistent cat-file pipe
-* Add a  column folding indicator to the commit message view to check the size of the first line (< 50 chars) [jmesnil]
