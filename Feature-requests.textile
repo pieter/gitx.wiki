@@ -1,6 +1,7 @@
 Put your ideas below:
 
 * A place to easy set the author informations, name and email.
+** This can be done in ~/.gitconfig.
 
 <br>
 
