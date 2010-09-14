@@ -1,2 +1,4 @@
+
+== Finished: ==
 * Graphs sometimes draw lines incorrectly
 * Graphs are still drawn when having a search
