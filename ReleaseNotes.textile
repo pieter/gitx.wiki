@@ -1,0 +1,4 @@
+h3. Changes in v0.2
+
+* Branch lines now have colors
+* Ref labels added to commits
