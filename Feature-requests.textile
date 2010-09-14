@@ -16,8 +16,6 @@ h3. Open Ideas
 
 * Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox).  Make sure it works for 3-fingered swipes on a MacBook, too. - [rwest]
 
-* Ignore the files listed in .gitignore in the listing of changed files. - [jammon]
-
 * Ignore certain branches on request. best configured via a per repository config file (idea: i keep issues of my project in the same repo but do not want to have them always intertwined with my line of development in gitx).
 
 * If the Application is installed in the Homefolder and there is a $HOME/bin folder, install the 'gitx' command line support there, not at /usr/local/bin -- [zeisss]
