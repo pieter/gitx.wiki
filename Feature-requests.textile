@@ -10,6 +10,8 @@ h3. Commonly requested features
 
 h3. Open Ideas
 
+* Magic Mouse 2-fingered swipe for next/previous commit in history view (like for next/previous email in Mail inbox) - [rwest]
+
 * Ignore the files listed in .gitignore in the listing of changed files. - [jammon]
 
 * Preference to always show "All branches" when starting GitX - "rajiv":http://github.com/rajiv/
