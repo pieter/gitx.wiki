@@ -18,7 +18,7 @@ h2. Common bugs / solutions
 h2. Finding/Fixing bugs yourself
 
 So, you know your way around Objective-C and/or JavaScript a little and think you can fix some simple bugs (or at least help in finding their source)? Great! Here are a few pointers what you should do:
-* *Always* check if the bug hasn't already been fixed, i.e. if there isn't already a patch in "master":github.com/pieter/gitx/tree/master
+* *Always* check if the bug hasn't already been fixed, i.e. if there isn't already a patch in "master":http://github.com/pieter/gitx/tree/master
 * If you have an idea where to start looking do so!
 * If you know that version x worked, but version y doesn't anymore (i.e.: *regression*), then start bisecting.
 * Keep your peers up-to-date on your progress, by reporting back through Lighthouse.
