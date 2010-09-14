@@ -4,6 +4,10 @@ If you add a feature here, please add your name or github username, as the wiki 
 
 h3. Open Ideas
 
+* Choice of default branch presentation upon starting gitx from console.
+I would like the default view upon starting gitx to be a view of ALL branches so I can quickly see the current state of synchronization between the different branches. At the moment upon starting gitx, I have to select “All branches” from the pull down. This itself is not a problem but you do it many times a day it becomes repetitive. If there were an option in the preferences to choose a default view then I could specify that I wish to view all branches as my default view. - "Kevin McDonagh":http://www.github.com/kevinmcdonagh
+
+
 <br>
 * Possibility to collapse commits in history view that are neither merge nor branch points so I have a better overview over merge status. "Uwe Mesecke":http://www.github.com/umesecke
 * I'd like to see both the selected branch _and_ the branch it is tracking in the history view.
