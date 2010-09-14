@@ -4,7 +4,11 @@ If you add a feature here, please add your name or github username, as the wiki 
 
 h3. Open Ideas
 
+<br>
+
 * Edit any commit from the history view; would rewind to the selected commit and allow you to amend it in the commit view. - "Joe":http://www.github.com/faithfulgeek
+
+<br>
 
 * Cmd+f find-in-diff/raw-file [dbr]
 
