@@ -1,6 +1,5 @@
 * After reordering a commit list, it's impossible to get the graph back
 * When selecting a parent, it doesn't show if you have a search open. Reset a search after selecting this?
-* in HTML view of commit messages, this.header and this.message need to have escapeHTML() run on them in case the message contains HTML elements
 * when you have more than one window/repository open, clicking on ( H | C ) switches the view in all windows, not just the current window.
 
 h2. Triaged
@@ -14,3 +13,4 @@ h2. Finished
 * Refreshing doesn't refresh the position of the labels
 * Graphs are still drawn when having a search
 * Still issues with graphs. Try graphing git's git repository. There should only be one lane at the initial revision. (git://git.kernel.org/pub/scm/git/git.git) [Fixed in 0ab2d8476236542caeb35d54fcc42d12cee5143f|]
+* in HTML view of commit messages, this.header and this.message need to have escapeHTML() run on them in case the message contains HTML elements
