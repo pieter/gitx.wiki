@@ -44,7 +44,7 @@ h3. Open Ideas
 
 * GitX hangs on limited or disfunctional internet connection. I guess this is related to the gravatar support. It would if gravatar images where loaded aynchronously, such that these fails don't block GitX. [schmidt]
 
-* Make GitX keyboard navigatable. "niko":http://github.com/niko/
+* Make GitX keyboard navigatable. - "niko":http://github.com/niko/
 (As far as I can tell) these shortcuts are missing:
 ** In 'History' view: switching panes
 ** In 'Commit' view: switching panes, staging files, unstaging files
