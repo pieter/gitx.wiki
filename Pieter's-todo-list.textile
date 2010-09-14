@@ -1,0 +1,18 @@
+h2. Use of this wiki page.
+
+This is Pieter's personal todo list page (though anyone is welcome to pick one of these things and implement them). Bug reports and feature requests belong at "Lighthouse":http://gitx.lighthouseapp.com/projects/17830-gitx.
+
+h3. Major features
+
+* Diff between any two commits / files
+* Add a clone GUI / add support for git:// links
+
+h3. Smaller features
+
+* Display SHA1 hashes as a column in the commit log list
+* Link commits in messages
+
+h3. Smallest / Bug features
+
+* Use a ValueTransformer for date string display
+* Use a persistent cat-file pipe
