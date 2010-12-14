@@ -14,6 +14,7 @@ You can help in a couple of ways:
 ** Make the diff viewer pretty. This thing is all in JavaScript / HTML so should be easy to do. [[Here|WorkingOnHTML]] is a description to get you started.
 ** Create interface mockups if you have a better idea.
 * Use it and *"file bugs":http://gitx.lighthouseapp.com/projects/17830-gitx*. If I don't hear about it, I won't fix it :)
+* Request features on the *"GitX Lighthouse":http://gitx.lighthouseapp.com/projects/17830-gitx* page.
 
 h2. When changing the XIB's
 
