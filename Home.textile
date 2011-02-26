@@ -1,3 +1,5 @@
+[This Branch of Gitx seems to no longer be active, but its unclear which folks are the ones which the community is focusing on, could someone who is up to date on this modify the wiki accordingly? ]
+
 *GitX* is a git GUI specifically for Mac OS X. It currently features a history viewer much like gitk and a commit GUI like git gui. But then in silky smooth OS X style! User-relevant information can be found on the <a href="http://gitx.frim.nl">GitX Homepage</a>.
 
 h2. Download
