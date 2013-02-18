@@ -1,7 +1,7 @@
 h2. This fork is no longer active
 
-A much improved version/fork is available at [[https://github.com/laullon/gitx/tree/]] also known as *"GitX (L)"*. 
-Visit the site [[http://gitx.laullon.com/]] for details.
+A much improved version/fork is available at [[https://github.com/rowanj/gitx]] also known as *"GitX-dev"*. 
+Visit the site [[http://rowanj.github.com/gitx/]] and [[http://gitx.org/]] for details.
 
 
 h2. GitX
