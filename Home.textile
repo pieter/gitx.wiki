@@ -2,9 +2,6 @@ h2. This fork is no longer active
 
 A much improved version/fork is available at [[https://github.com/laullon/gitx]] *"GitX (L)"* or [[https://github.com/rowanj/gitx]] *"GitX-dev"*. 
 
-Visit [[http://gitx.org/]] for updates and general information about popular GitX forks.
-
-
 h2. GitX
 
 *GitX* is a git GUI specifically for Mac OS X. It currently features a history viewer much like gitk and a commit GUI like git gui. But then in silky smooth OS X style! User-relevant information can be found on the <a href="http://gitx.frim.nl">GitX Homepage</a>.
