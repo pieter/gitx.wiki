@@ -1,4 +1,4 @@
-h2. This fork is no longer active
+h2. This original work is no longer active
 
 A much improved version/fork is available at [[https://github.com/laullon/gitx]] *"GitX (L)"* or [[https://github.com/rowanj/gitx]] *"GitX-dev"*. 
 
